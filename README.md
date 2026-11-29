@@ -42,6 +42,7 @@ Community nodes run third-party code in your n8n instance. This list is not a se
 
 | Package | What it adds | Source |
 | --- | --- | --- |
+| [`@emailverifier/n8n-nodes-emailverifier`](https://www.npmjs.com/package/@emailverifier/n8n-nodes-emailverifier) | Verify emails and detect disposable domains with emailverifier.dev. | [GitHub](https://github.com/usamaejaz/n8n-nodes-emailverifier) · [emailverifier.dev](https://emailverifier.dev) |
 | [`@nativeship/n8n-nodes-reoon-email-verifier`](https://www.npmjs.com/package/@nativeship/n8n-nodes-reoon-email-verifier) | Check email addresses in quick or power mode and submit lists for bulk verification with Reoon Email Verifier. | [GitHub](https://github.com/nativeship/n8n-nodes-reoon-email-verifier) · [NativeShip](https://www.nativeship.io/nodes/reoon-email-verifier) |
 
 ## Sales & Lead Generation
