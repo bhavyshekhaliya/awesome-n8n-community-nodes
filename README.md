@@ -60,6 +60,7 @@ Community nodes run third-party code in your n8n instance. This list is not a se
 
 | Package | What it adds | Source |
 | --- | --- | --- |
+| [`n8n-nodes-nadia`](https://www.npmjs.com/package/n8n-nodes-nadia) | Schedule posts to Instagram, Facebook, TikTok, YouTube, Pinterest, LinkedIn, X and more, upload media, read analytics, and start workflows on published posts, comments and DMs with UseNadia. | [GitHub](https://github.com/usenadia/n8n-nodes-nadia) |
 | [`@nativeship/n8n-nodes-postbridge`](https://www.npmjs.com/package/@nativeship/n8n-nodes-postbridge) | Create and schedule social posts, check publishing results, and view analytics with Post Bridge. | [GitHub](https://github.com/nativeship/n8n-nodes-postbridge) · [NativeShip](https://www.nativeship.io/nodes/postbridge) |
 
 ## Contributing
