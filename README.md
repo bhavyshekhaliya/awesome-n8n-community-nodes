@@ -48,6 +48,7 @@ Community nodes run third-party code in your n8n instance. This list is not a se
 
 | Package | What it adds | Source |
 | --- | --- | --- |
+| [`@leadsetsai/n8n-nodes-leadsets`](https://www.npmjs.com/package/@leadsetsai/n8n-nodes-leadsets) | Search and enrich B2B people and companies, verify emails, and read company websites and job postings with Leadsets. | [GitHub](https://github.com/leadsets/n8n-nodes-leadsets) |
 | [`@nativeship/n8n-nodes-sendpilot`](https://www.npmjs.com/package/@nativeship/n8n-nodes-sendpilot) | Manage LinkedIn campaigns and leads, read inbox conversations, and send messages with SendPilot. | [GitHub](https://github.com/nativeship/n8n-nodes-sendpilot) · [NativeShip](https://www.nativeship.io/nodes/sendpilot) |
 
 ## SEO
