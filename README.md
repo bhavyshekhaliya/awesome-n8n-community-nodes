@@ -54,6 +54,7 @@ Community nodes run third-party code in your n8n instance. This list is not a se
 
 | Package | What it adds | Source |
 | --- | --- | --- |
+| [`n8n-nodes-grades`](https://www.npmjs.com/package/n8n-nodes-grades) | Read and reply to customer reviews from Google and other review sites, manage AI reply drafts, send review requests, and trigger workflows on new reviews with Grades.com. | [GitHub](https://github.com/smart-sites/grades-n8n-nodes) |
 | [`@nativeship/n8n-nodes-outrank`](https://www.npmjs.com/package/@nativeship/n8n-nodes-outrank) | Generate articles and keywords, manage site content, and read Search Console performance with Outrank. | [GitHub](https://github.com/nativeship/n8n-nodes-outrank) · [NativeShip](https://www.nativeship.io/nodes/outrank) |
 
 ## Social Media
