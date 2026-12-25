@@ -49,6 +49,7 @@ Community nodes run third-party code in your n8n instance. This list is not a se
 | Package | What it adds | Source |
 | --- | --- | --- |
 | [`@nativeship/n8n-nodes-sendpilot`](https://www.npmjs.com/package/@nativeship/n8n-nodes-sendpilot) | Manage LinkedIn campaigns and leads, read inbox conversations, and send messages with SendPilot. | [GitHub](https://github.com/nativeship/n8n-nodes-sendpilot) · [NativeShip](https://www.nativeship.io/nodes/sendpilot) |
+| [`@supermacaw/n8n-nodes-supermacaw`](https://www.npmjs.com/package/@supermacaw/n8n-nodes-supermacaw) | Look up partners and their links, poll for new applications, and read commissions from SuperMacaw. | [GitHub](https://github.com/heyalizaid/n8n-nodes-supermacaw) |
 
 ## SEO
 
