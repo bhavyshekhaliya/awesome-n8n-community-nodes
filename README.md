@@ -55,6 +55,7 @@ Community nodes run third-party code in your n8n instance. This list is not a se
 | Package | What it adds | Source |
 | --- | --- | --- |
 | [`@nativeship/n8n-nodes-outrank`](https://www.npmjs.com/package/@nativeship/n8n-nodes-outrank) | Generate articles and keywords, manage site content, and read Search Console performance with Outrank. | [GitHub](https://github.com/nativeship/n8n-nodes-outrank) · [NativeShip](https://www.nativeship.io/nodes/outrank) |
+| [`n8n-nodes-gutenberg-blocks`](https://www.npmjs.com/package/n8n-nodes-gutenberg-blocks) | Convert Markdown to WordPress Gutenberg blocks, convert blocks back to Markdown (for RAG and `llms.txt`), and parse, build, or strip block markup with zero runtime dependencies. | [GitHub](https://github.com/elalmy/n8n-nodes-gutenberg-blocks) |
 
 ## Social Media
 
