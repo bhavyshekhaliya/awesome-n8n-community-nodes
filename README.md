@@ -20,6 +20,7 @@ Community nodes run third-party code in your n8n instance. This list is not a se
 - [AI & LLM](#ai--llm)
 - [Analytics & BI](#analytics--bi)
 - [Email & Newsletters](#email--newsletters)
+- [Monitoring & Alerting](#monitoring--alerting)
 - [Sales & Lead Generation](#sales--lead-generation)
 - [SEO](#seo)
 - [Social Media](#social-media)
@@ -43,6 +44,12 @@ Community nodes run third-party code in your n8n instance. This list is not a se
 | Package | What it adds | Source |
 | --- | --- | --- |
 | [`@nativeship/n8n-nodes-reoon-email-verifier`](https://www.npmjs.com/package/@nativeship/n8n-nodes-reoon-email-verifier) | Check email addresses in quick or power mode and submit lists for bulk verification with Reoon Email Verifier. | [GitHub](https://github.com/nativeship/n8n-nodes-reoon-email-verifier) · [NativeShip](https://www.nativeship.io/nodes/reoon-email-verifier) |
+
+## Monitoring & Alerting
+
+| Package | What it adds | Source |
+| --- | --- | --- |
+| [`@upwatchly/n8n-nodes-upwatchly`](https://www.npmjs.com/package/@upwatchly/n8n-nodes-upwatchly) | Trigger workflows when incidents open, are acknowledged or resolve, and manage monitors and maintenance windows. | [GitHub](https://github.com/upWatchly/n8n-nodes-upwatchly) |
 
 ## Sales & Lead Generation
 
