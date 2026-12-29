@@ -31,6 +31,7 @@ Community nodes run third-party code in your n8n instance. This list is not a se
 | Package | What it adds | Source |
 | --- | --- | --- |
 | [`@nativeship/n8n-nodes-supermemory`](https://www.npmjs.com/package/@nativeship/n8n-nodes-supermemory) | Add documents and memories, search stored knowledge, and retrieve user profiles with Supermemory. | [GitHub](https://github.com/nativeship/n8n-nodes-supermemory) · [NativeShip](https://www.nativeship.io/nodes/supermemory) |
+| [`n8n-nodes-neomundi`](https://www.npmjs.com/package/n8n-nodes-neomundi) | Version 0.2.0 groups workflow steps and observation receipts into a mission manifest and compares runs of the same mission. | [GitHub](https://github.com/neomundi-io/n8n-nodes-neomundi) |
 
 ## Analytics & BI
 
