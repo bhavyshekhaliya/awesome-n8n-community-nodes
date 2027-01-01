@@ -37,6 +37,7 @@ Community nodes run third-party code in your n8n instance. This list is not a se
 | Package | What it adds | Source |
 | --- | --- | --- |
 | [`@nativeship/n8n-nodes-trustmrr`](https://www.npmjs.com/package/@nativeship/n8n-nodes-trustmrr) | Browse startups, filter by verified revenue and sale status, and retrieve startup profiles with TrustMRR. | [GitHub](https://github.com/nativeship/n8n-nodes-trustmrr) · [NativeShip](https://www.nativeship.io/nodes/trustmrr) |
+| [`@thejobsapi/n8n-nodes-thejobsapi`](https://www.npmjs.com/package/@thejobsapi/n8n-nodes-thejobsapi) | Track hiring by role and location, retrieve full job descriptions and trigger workflows when employer postings change. | [GitHub](https://github.com/thejobsapi/n8n-nodes-thejobsapi) |
 
 ## Email & Newsletters
 
